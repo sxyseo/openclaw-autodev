@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Snake Game</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+    .game-container {
+      text-align: center;
+    }
+    h1 {
+      color: #00ff88;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px rgba(0, 255, 136, 0.5);
+    }
+    .score-board {
+      display: flex;
+      justify-content: center;
+      gap: 40px;
+      margin-bottom: 20px;
+    }
+    .score-item {
+      color: #fff;
+      font-size: 18px;
+    }
+    .score-item span {
+      color: #00ff88;
+      font-weight: bold;
+    }
+    #gameCanvas {
+      border: 3px solid #00ff88;
+      border-radius: 10px;
+      box-shadow: 0 0 20px rgba(0, 255, 136, 0.3);
+    }
+    .instructions {
+      color: #888;
+      margin-top: 20px;
+      font-size: 14px;
+    }
+    .instructions kbd {
+      background: #333;
+      padding: 2px 8px;
+      border-radius: 4px;
+      color: #00ff88;
+    }
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <h1>Snake Game</h1>
+    <div class="score-board">
+      <div class="score-item">Score: <span id="score">0</span></div>
+      <div class="score-item">High Score: <span id="highScore">0</span></div>
+    </div>
+    <canvas id="gameCanvas" width="400" height="400"></canvas>
+    <div class="instructions">
+      Use <kbd>Arrow Keys</kbd> to move | <kbd>Space</kbd> to pause | <kbd>R</kbd> to restart
+    </div>
+  </div>
+  <script type="module" src="/src/index.ts"></script>
+</body>
+</html>
